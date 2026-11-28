@@ -1,26 +1,10 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Shemar Marks — Freelance AWS, Linux and Terraform infrastructure services" /></p>
+<p align="center"><img src="assets/shemar-marks-profile.svg" width="100%" alt="Shemar Marks" /></p>
 
-## Infrastructure, with a recovery plan
+I work in tech. I make videos and talk about just about anything that interests me. With that being said, I hope you stick around, like what I make, and enjoy.
 
-I'm **Shemar Marks**. I help small teams deploy and migrate workloads, harden Linux hosts, improve monitoring and test recovery. I verify what changed and leave the system operable with a usable handover.
+[YouTube](https://www.youtube.com/@shemarhn) · [X](https://x.com/Shemarhn) · [LinkedIn](https://www.linkedin.com/in/shemar-marks-11ba4820b/)
 
-**[Discuss your infrastructure](mailto:hello@shemarmarks.com?subject=Infrastructure%20project%20enquiry)** · **[Services & portfolio](https://shemarmarks.com/)** · **[LinkedIn](https://www.linkedin.com/in/shemar-marks-11ba4820b/)**
-
-### What you can hire me for
-
-| Client need | Work and deliverables |
-| --- | --- |
-| **Deploy & migrate** | Linux/AWS deployment, Terraform or scripts where useful, migration and rollback steps, architecture notes and handover. |
-| **Secure & operate** | Baseline assessment, Linux access/network/service hardening, verification results, change record and operations checklist. |
-| **Monitor & maintain** | Health checks, logs and useful alerts, troubleshooting, validated monitoring configuration and response procedures. |
-| **Back up & recover** | Backup configuration, restore workflow, integrity checks, recovery exercises and documented limits. |
-| **Ongoing infrastructure care** | Agreed recurring monitoring/backup/patch reviews, resource health, configuration upkeep, troubleshooting and concise operational reporting. |
-
-### How I work
-
-Understand the workload and constraints, agree scope and acceptance checks, implement the change, verify the result, then hand over configuration and runbooks. One-off work can continue into an agreed monthly maintenance scope. Support hours, included tasks and response expectations are defined for each engagement; no 24/7 cover or production SLA is implied.
-
-### Infrastructure proof
+## Infrastructure projects
 
 **[Northstar Repairs: migration & recovery](https://github.com/Shemarhn/northstar-aws-recovery)**
 
@@ -46,13 +30,7 @@ All three engagements use synthetic business data. They demonstrate executed lab
 
 Linux, AWS, Terraform, Proxmox, Bash and Python. Practical work spans deployment, access controls, systemd services, monitoring, backup and recovery. The case studies identify which controls were designed, configured and actually observed.
 
-### Supporting software work
+## Software projects
 
 - [GitHub Ranked](https://github.com/Shemarhn/Github_Ranked): Next.js/TypeScript contribution dashboard and embeddable badges with GitHub API integration and caching.
 - [ClearLedger](https://github.com/Shemarhn/ClearLedger): Flutter personal-finance application project with a FastAPI backend and Supabase.
-
-### Start a conversation
-
-Tell me **what you're running**, **what is not working or needs to change**, and **the outcome you want**. We can define a practical scope, acceptance checks and the handover from there.
-
-**[hello@shemarmarks.com](mailto:hello@shemarmarks.com?subject=Infrastructure%20project%20enquiry)** · **[Portfolio](https://shemarmarks.com/)**
