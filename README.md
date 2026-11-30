@@ -19,7 +19,6 @@ const shemar = {
   dayJob: "cloud infrastructure and Linux",
   makes: ["videos", "a newsletter called Margin Notes"],
   into: ["games", "anime", "manga", "manhwa", "music", "phones and gadgets"],
-  favourite: "Tokyo Ghoul",
 };
 ```
 
