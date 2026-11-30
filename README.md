@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Shemar Marks. Exploring the things we love and why they work." src="assets/hero-dark.svg" width="100%">
-</picture>
+<img src="assets/banner.svg" alt="Shemar Marks. Exploring the things we love and why they work." width="100%">
 
 <p align="center">
   <a href="https://www.youtube.com/@shemarhn"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
