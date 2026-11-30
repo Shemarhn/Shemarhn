@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="presentation">
-<style>.run { animation: run 6s linear infinite; } @keyframes run { from { transform: translateX(-300px); } to { transform: translateX(1200px); } }</style>
-<defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity="0"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></linearGradient></defs>
-<line x1="0" y1="12" x2="1200" y2="12" stroke="#27243A" stroke-width="1.5"/>
-<rect class="run" x="0" y="10.5" width="300" height="3" rx="1.5" fill="url(#s)"/>
-</svg>
