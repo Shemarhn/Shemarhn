@@ -1,36 +1,77 @@
-<p align="center"><img src="assets/shemar-marks-profile.svg" width="100%" alt="Shemar Marks" /></p>
+<a href="https://www.youtube.com/@shemarhn">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Shemar Marks — Exploring the things we love and why they work. Technology · Gaming · Stories." src="assets/hero-dark.svg" width="100%">
+  </picture>
+</a>
 
-I work in tech. I make videos and talk about just about anything that interests me. With that being said, I hope you stick around, like what I make, and enjoy.
+<p align="center">
+  <a href="https://www.youtube.com/@shemarhn">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1100&color=A78BFA&center=true&vCenter=true&width=620&lines=I+make+video+essays+about+why+things+work.;Tech+%C2%B7+Games+%C2%B7+Manga+%26+Anime+%C2%B7+Stories;Now+filming%3A+a+deep+dive+on+Choujin+X;Read+along+in+Margin+Notes+%E2%9C%8E" alt="I make video essays about why things work." />
+  </a>
+</p>
 
-[YouTube](https://www.youtube.com/@shemarhn) · [X](https://x.com/Shemarhn) · [LinkedIn](https://www.linkedin.com/in/shemar-marks-11ba4820b/)
+<p align="center">
+  <a href="https://www.youtube.com/@shemarhn"><img src="https://img.shields.io/badge/YouTube-@shemarhn-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://shemarmarks.beehiiv.com"><img src="https://img.shields.io/badge/Newsletter-Margin_Notes-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Margin Notes newsletter" /></a>
+  <a href="https://x.com/Shemarhn"><img src="https://img.shields.io/badge/X-@shemarhn-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/shemar-marks-11ba4820b/"><img src="https://img.shields.io/badge/LinkedIn-Shemar_Marks-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://shemarmarks.com"><img src="https://img.shields.io/badge/shemarmarks.com-rebuilding-FBBF24?style=for-the-badge&logo=astro&logoColor=black" alt="shemarmarks.com" /></a>
+</p>
 
-## Infrastructure projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img alt="" src="assets/divider-light.svg" width="100%">
+</picture>
 
-**[Northstar Repairs: migration & recovery](https://github.com/Shemarhn/northstar-aws-recovery)**
+### Hey, I'm Shemar 👋
 
-Executed synthetic engagement: migrated a Python/SQLite workload from Proxmox to AWS with Terraform, S3 backups and CloudWatch/SNS. A replacement server started with zero jobs and recovered all six, including `DR-TEST`, with integrity and health `ok`. One operator-observed recovery took **12 minutes exactly**, **2026-10-04 20:32:16–20:44:16 UTC**, including CloudShell recycling and Terraform reinstallation. AWS resources were destroyed after evidence preservation.
+A computer science grad from Jamaica 🇯🇲 who builds infrastructure by day and takes things apart on camera by night.
 
-[Case study](https://github.com/Shemarhn/northstar-aws-recovery/blob/main/docs/CASE-STUDY.md) · [Recovery timeline](https://github.com/Shemarhn/northstar-aws-recovery/blob/main/evidence/disaster-recovery/recovery-timeline.md) · [Evidence](https://github.com/Shemarhn/northstar-aws-recovery/tree/main/evidence)
+My videos and writing look at the stuff we love — tech, games, manga, anime and the stories inside them — and keep asking the same question: **why does it work?** Why does a story land, why does a mechanic click, why can't we leave an ecosystem? I'm a systems thinker who happens to love storytelling, so that's the lens.
 
-**[Cedarfield: Linux hardening & operations](https://github.com/Shemarhn/cedarfield-linux-operations)**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pillars-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/pillars-light.svg">
+  <img alt="Technology: why do ecosystems keep us locked in? Gaming: why does a mechanic just feel right? Stories: why does a world feel alive?" src="assets/pillars-dark.svg" width="100%">
+</picture>
 
-Executed synthetic Ubuntu/WSL2 engagement: assessed a working application host, reduced peer-visible tested ports from two to one, replaced root app execution with a dedicated service identity, restricted private configuration to `0600`, verified key-only SSH and firewall denial, and triggered a real Fail2ban ban with safe failed-key events. The three-record workload remained healthy. Backup integrity, rollback and final re-hardening checks passed.
+### 🛰️ Right now
 
-[Case study](https://github.com/Shemarhn/cedarfield-linux-operations/blob/main/docs/CASE-STUDY.md) · [Evidence](https://github.com/Shemarhn/cedarfield-linux-operations/tree/main/evidence) · [Operations runbook](https://github.com/Shemarhn/cedarfield-linux-operations/blob/main/docs/RUNBOOK.md)
+| | |
+|:--|:--|
+| 🎬 **Filming** | A video essay on *Choujin X* by Sui Ishida |
+| ✎ **Writing** | [Margin Notes](https://shemarmarks.beehiiv.com) — the newsletter, launching with the first video |
+| 🛠️ **Building** | [shemarmarks.com](https://shemarmarks.com), rebuilt from scratch |
 
-**[Harborlight: operations automation & recurring maintenance](https://github.com/Shemarhn/harborlight-operations-automation)**
+### 🧰 Toolbox
 
-Executed synthetic Ubuntu engagement: built six repeatable operating checks, verified online backups, an isolated restore drill, incident transitions and a guarded restart workflow. All **15 live acceptance scenarios** and **19 boundary tests** passed. A recovered app served the same five orders; two automatic systemd audits ran. Drift, corrupt backups, overlapping operations and cooldown correctly blocked unsafe actions; final health and rollback passed.
+Before (and alongside) the videos, I build and run infrastructure.
 
-[Case study](https://github.com/Shemarhn/harborlight-operations-automation/blob/main/docs/CASE-STUDY.md) · [Retained evidence](https://github.com/Shemarhn/harborlight-operations-automation/tree/main/evidence) · [Operations runbook](https://github.com/Shemarhn/harborlight-operations-automation/blob/main/docs/RUNBOOK.md)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,ubuntu,aws,cloudflare,terraform,docker,githubactions,bash,py,ts,nextjs,astro,flutter,git&theme=dark&perline=14">
+    <img alt="Linux, Ubuntu, AWS, Cloudflare, Terraform, Docker, GitHub Actions, Bash, Python, TypeScript, Next.js, Astro, Flutter, Git" src="https://skillicons.dev/icons?i=linux,ubuntu,aws,cloudflare,terraform,docker,githubactions,bash,py,ts,nextjs,astro,flutter,git&theme=light&perline=14">
+  </picture>
+</p>
 
-All three engagements use synthetic business data. They demonstrate executed lab work, not paid-client delivery or production uptime. Northstar's duration is one observation, not a repeatability guarantee or measured RPO. Cedarfield ran locally in isolated WSL2 namespaces, not on Proxmox; its local backup is not independent disaster recovery. Harborlight ran on a disposable free GitHub-hosted runner; local events do not prove external alert delivery or continuous monitoring.
+### 🔭 Things I've built
 
-### Infrastructure tools
+| Project | What it is |
+|:--|:--|
+| [**GitHub Ranked**](https://github.com/Shemarhn/Github_Ranked) | A contribution-ranking dashboard with embeddable badges — Next.js, TypeScript, the GitHub GraphQL API and Redis caching. |
+| [**ClearLedger**](https://github.com/Shemarhn/ClearLedger) | A personal-finance app — Flutter, FastAPI and Supabase, with receipt parsing, budgets and exports. |
 
-Linux, AWS, Terraform, Proxmox, Bash and Python. Practical work spans deployment, access controls, systemd services, monitoring, backup and recovery. The case studies identify which controls were designed, configured and actually observed.
+### 🐍 Contributions, eaten
 
-## Software projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shemarhn/Shemarhn/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shemarhn/Shemarhn/output/snake-light.svg">
+  <img alt="A snake eating this year's contribution graph" src="https://raw.githubusercontent.com/Shemarhn/Shemarhn/output/snake-light.svg" width="100%">
+</picture>
 
-- [GitHub Ranked](https://github.com/Shemarhn/Github_Ranked): Next.js/TypeScript contribution dashboard and embeddable badges with GitHub API integration and caching.
-- [ClearLedger](https://github.com/Shemarhn/ClearLedger): Flutter personal-finance application project with a FastAPI backend and Supabase.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img alt="Thanks for stopping by — see you in the margins." src="assets/footer-light.svg" width="100%">
+</picture>
