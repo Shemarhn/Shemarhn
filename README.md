@@ -1,36 +1,43 @@
-<p align="center"><img src="assets/shemar-marks-profile.svg" width="100%" alt="Shemar Marks" /></p>
+<img src="assets/banner.svg" alt="Shemar Marks. Exploring the things we love and why they work." width="100%">
 
-I work in tech. I make videos and talk about just about anything that interests me. With that being said, I hope you stick around, like what I make, and enjoy.
+<p align="center">
+  <a href="https://www.youtube.com/@shemarhn"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://shemarmarks.beehiiv.com"><img src="https://img.shields.io/badge/Margin_Notes-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Margin Notes newsletter" /></a>
+  <a href="https://x.com/Shemarhn"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/shemar-marks-11ba4820b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://shemarmarks.com"><img src="https://img.shields.io/badge/shemarmarks.com-111114?style=for-the-badge&logo=astro&logoColor=white" alt="shemarmarks.com" /></a>
+</p>
 
-[YouTube](https://www.youtube.com/@shemarhn) · [X](https://x.com/Shemarhn) · [LinkedIn](https://www.linkedin.com/in/shemar-marks-11ba4820b/)
+## Hey, I'm Shemar
 
-## Infrastructure projects
+I work in tech, mostly cloud infrastructure and Linux, and I make videos. They're about whatever I'm into at the time: games, anime, manga, tech, and why some of it works as well as it does.
 
-**[Northstar Repairs: migration & recovery](https://github.com/Shemarhn/northstar-aws-recovery)**
+```js
+const shemar = {
+  pronouns: ["he", "him"],
+  basedIn: "Jamaica",
+  dayJob: "cloud infrastructure and Linux",
+  makes: ["videos", "a newsletter called Margin Notes"],
+  into: ["games", "anime", "manga", "manhwa", "music", "phones and gadgets"],
+};
+```
 
-Executed synthetic engagement: migrated a Python/SQLite workload from Proxmox to AWS with Terraform, S3 backups and CloudWatch/SNS. A replacement server started with zero jobs and recovered all six, including `DR-TEST`, with integrity and health `ok`. One operator-observed recovery took **12 minutes exactly**, **2026-10-04 20:32:16–20:44:16 UTC**, including CloudShell recycling and Terraform reinstallation. AWS resources were destroyed after evidence preservation.
+## What I work with
 
-[Case study](https://github.com/Shemarhn/northstar-aws-recovery/blob/main/docs/CASE-STUDY.md) · [Recovery timeline](https://github.com/Shemarhn/northstar-aws-recovery/blob/main/evidence/disaster-recovery/recovery-timeline.md) · [Evidence](https://github.com/Shemarhn/northstar-aws-recovery/tree/main/evidence)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cubuntu%2Caws%2Cazure%2Cterraform%2Cdocker%2Ccloudflare%2Cgithubactions%2Cgithub%2Cgit%2Cbash%2Cpy&theme=dark&perline=12">
+    <img alt="Linux, Ubuntu, AWS, Azure, Terraform, Docker, Cloudflare, GitHub Actions, GitHub, Git, Bash, Python" src="https://skillicons.dev/icons?i=linux%2Cubuntu%2Caws%2Cazure%2Cterraform%2Cdocker%2Ccloudflare%2Cgithubactions%2Cgithub%2Cgit%2Cbash%2Cpy&theme=light&perline=12">
+  </picture>
+</p>
 
-**[Cedarfield: Linux hardening & operations](https://github.com/Shemarhn/cedarfield-linux-operations)**
+<p>
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+</p>
 
-Executed synthetic Ubuntu/WSL2 engagement: assessed a working application host, reduced peer-visible tested ports from two to one, replaced root app execution with a dedicated service identity, restricted private configuration to `0600`, verified key-only SSH and firewall denial, and triggered a real Fail2ban ban with safe failed-key events. The three-record workload remained healthy. Backup integrity, rollback and final re-hardening checks passed.
-
-[Case study](https://github.com/Shemarhn/cedarfield-linux-operations/blob/main/docs/CASE-STUDY.md) · [Evidence](https://github.com/Shemarhn/cedarfield-linux-operations/tree/main/evidence) · [Operations runbook](https://github.com/Shemarhn/cedarfield-linux-operations/blob/main/docs/RUNBOOK.md)
-
-**[Harborlight: operations automation & recurring maintenance](https://github.com/Shemarhn/harborlight-operations-automation)**
-
-Executed synthetic Ubuntu engagement: built six repeatable operating checks, verified online backups, an isolated restore drill, incident transitions and a guarded restart workflow. All **15 live acceptance scenarios** and **19 boundary tests** passed. A recovered app served the same five orders; two automatic systemd audits ran. Drift, corrupt backups, overlapping operations and cooldown correctly blocked unsafe actions; final health and rollback passed.
-
-[Case study](https://github.com/Shemarhn/harborlight-operations-automation/blob/main/docs/CASE-STUDY.md) · [Retained evidence](https://github.com/Shemarhn/harborlight-operations-automation/tree/main/evidence) · [Operations runbook](https://github.com/Shemarhn/harborlight-operations-automation/blob/main/docs/RUNBOOK.md)
-
-All three engagements use synthetic business data. They demonstrate executed lab work, not paid-client delivery or production uptime. Northstar's duration is one observation, not a repeatability guarantee or measured RPO. Cedarfield ran locally in isolated WSL2 namespaces, not on Proxmox; its local backup is not independent disaster recovery. Harborlight ran on a disposable free GitHub-hosted runner; local events do not prove external alert delivery or continuous monitoring.
-
-### Infrastructure tools
-
-Linux, AWS, Terraform, Proxmox, Bash and Python. Practical work spans deployment, access controls, systemd services, monitoring, backup and recovery. The case studies identify which controls were designed, configured and actually observed.
-
-## Software projects
-
-- [GitHub Ranked](https://github.com/Shemarhn/Github_Ranked): Next.js/TypeScript contribution dashboard and embeddable badges with GitHub API integration and caching.
-- [ClearLedger](https://github.com/Shemarhn/ClearLedger): Flutter personal-finance application project with a FastAPI backend and Supabase.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shemarhn/Shemarhn/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shemarhn/Shemarhn/output/snake-light.svg">
+  <img alt="A snake eating this year's contribution graph" src="https://raw.githubusercontent.com/Shemarhn/Shemarhn/output/snake-light.svg" width="100%">
+</picture>
