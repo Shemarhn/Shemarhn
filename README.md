@@ -31,8 +31,8 @@ const shemar = {
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,ubuntu,aws,azure,terraform,docker,cloudflare,githubactions,github,git,bash,py&theme=dark&perline=12">
-    <img alt="Linux, Ubuntu, AWS, Azure, Terraform, Docker, Cloudflare, GitHub Actions, GitHub, Git, Bash, Python" src="https://skillicons.dev/icons?i=linux,ubuntu,aws,azure,terraform,docker,cloudflare,githubactions,github,git,bash,py&theme=light&perline=12">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cubuntu%2Caws%2Cazure%2Cterraform%2Cdocker%2Ccloudflare%2Cgithubactions%2Cgithub%2Cgit%2Cbash%2Cpy&theme=dark&perline=12">
+    <img alt="Linux, Ubuntu, AWS, Azure, Terraform, Docker, Cloudflare, GitHub Actions, GitHub, Git, Bash, Python" src="https://skillicons.dev/icons?i=linux%2Cubuntu%2Caws%2Cazure%2Cterraform%2Cdocker%2Ccloudflare%2Cgithubactions%2Cgithub%2Cgit%2Cbash%2Cpy&theme=light&perline=12">
   </picture>
 </p>
 
