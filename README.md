@@ -2,6 +2,8 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@shemarhn"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.tiktok.com/@shemarhn"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.instagram.com/shemarhn/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://shemarmarks.beehiiv.com"><img src="https://img.shields.io/badge/Margin_Notes-7C3AED?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Margin Notes newsletter" /></a>
   <a href="https://x.com/Shemarhn"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.linkedin.com/in/shemar-marks-11ba4820b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
